@@ -1,0 +1,80 @@
+/* Design tokens distilled from Apple HIG / Material 3 / Fluent 2 /
+   IBM Carbon / Atlassian / Ant Design. Pick one system per product;
+   these variables encode the shared consensus scale. */
+
+:root {
+  /* Spacing: 4px base, 8px rhythm (Fluent ramp ∩ Atlassian ∩ Material) */
+  --space-0: 0;
+  --space-025: 2px;   /* icon micro-alignment only */
+  --space-050: 4px;   /* icon-to-label */
+  --space-075: 6px;
+  --space-100: 8px;   /* tight gap */
+  --space-150: 12px;  /* default control padding */
+  --space-200: 16px;  /* card padding (compact), page margin (mobile) */
+  --space-250: 20px;
+  --space-300: 24px;  /* card padding (standard), section gap */
+  --space-400: 32px;  /* section separation */
+  --space-500: 40px;
+  --space-600: 48px;  /* large section gap */
+  --space-800: 64px;  /* page-level */
+  --space-1000: 80px;
+  --space-1200: 96px; /* hero / Carbon layout scale */
+
+  /* Type scale (desktop web; mobile body 15-17px per Apple/Material) */
+  --font-caption: 12px;
+  --font-body: 14px;
+  --font-body-lg: 16px;
+  --font-subtitle: 16px;
+  --font-title-3: 20px;
+  --font-title-2: 24px;
+  --font-title-1: 28px;
+  --font-display: 34px;
+  --leading-body: 1.5;
+  --leading-title: 1.2;
+  --measure: 65ch; /* max line length */
+
+  /* Radius (Fluent/Atlassian/Ant consensus; Carbon = 0) */
+  --radius-xs: 2px;
+  --radius-sm: 4px;   /* buttons, inputs */
+  --radius-md: 6px;
+  --radius-lg: 8px;   /* cards */
+  --radius-xl: 12px;  /* modals */
+  --radius-full: 999px;
+
+  /* Control heights */
+  --control-sm: 32px;
+  --control-md: 40px;
+  --control-lg: 48px;
+  --touch-min: 44px; /* Apple 44pt; Material 48dp */
+
+  /* Layout */
+  --page-margin-mobile: 16px;
+  --page-margin-tablet: 24px;
+  --page-margin-desktop: 32px;
+  --content-max: 1296px;      /* Atlassian fixed-wide */
+  --content-max-reading: 864px;
+  --gutter: 24px;             /* Ant dashboard / Material expanded */
+  --gutter-dense: 16px;       /* Ant list/form */
+
+  /* Semantic color roles (fill per brand; contrast: text >= 4.5:1) */
+  --color-text: #1a1a1a;
+  --color-text-subtle: #5f6368;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f4f4f4;
+  --color-border: #d9d9d9;
+  --color-brand: #1677ff;     /* one primary action per screen */
+  --color-danger: #d93025;
+  --color-success: #1e8e3e;
+  --color-warning: #e37400;
+  --focus-ring: 2px solid var(--color-brand);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-text: #e8eaed;
+    --color-text-subtle: #9aa0a6;
+    --color-surface: #1f1f1f;
+    --color-surface-muted: #2a2a2a;
+    --color-border: #3c4043;
+  }
+}
